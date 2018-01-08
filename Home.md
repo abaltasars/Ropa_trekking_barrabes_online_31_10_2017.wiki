@@ -12,9 +12,13 @@ The repository contains the following files:
 
 M2.851_20171_Práctica2_ABALTASARS.pdf : Contains the answers to the educational work
 CodigoPRACTICA2.R: R code created for this educational work
+
 productos.csv: source data 
+
 categorias.csv: list of different categories which we have used for creating subsets
+
 estadisticas.csv: output with the statistic calculations for the subsets
+
 resultado.csv: output with the sum of the mean and the median.
 
 
